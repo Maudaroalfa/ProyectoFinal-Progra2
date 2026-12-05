@@ -1,0 +1,145 @@
+@font-face {
+    font-family: 'Sora';
+    src: url(../fonts/sora-400-latin.woff2) format('woff2');
+}
+
+body {
+    margin: 0;
+    background-color: #06070b;
+    color: #eef0f6;
+    font-family: 'Sora', Arial, sans-serif;
+}
+
+/* barra de navegación */
+.barra {
+    display: flex;
+    justify-content: space-between;
+    background-color: #0c0e15;
+    border-bottom: 1px solid #252a38;
+}
+
+.barra ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.barra ul li a {
+    display: block;
+    color: #a2aabd;
+    padding: 14px 14px;
+    text-decoration: none;
+}
+
+.barra ul li a:hover {
+    color: white;
+}
+
+.barra ul li a.active {
+    color: white;
+    border-bottom: 2px solid #a78bfa;
+}
+
+.sesion {
+    padding: 14px;
+    color: #a2aabd;
+}
+
+.sesion a {
+    color: #a78bfa;
+    margin-left: 10px;
+}
+
+/* contenido */
+.contenido {
+    padding: 20px 40px;
+}
+
+.contenido p {
+    color: #a2aabd;
+}
+
+label {
+    display: inline-block;
+    width: 200px;
+    margin: 6px 0;
+}
+
+input {
+    width: 250px;
+    padding: 8px;
+    margin: 6px 0;
+    background-color: #11141d;
+    color: #eef0f6;
+    border: 1px solid #252a38;
+    border-radius: 8px;
+}
+
+/* botones */
+.boton {
+    width: 110px;
+    height: 36px;
+    margin: 10px 6px 0 0;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #7c3aed, #0891b2);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton.rojo {
+    background: #be123c;
+}
+
+.mensaje {
+    display: block;
+    margin-top: 14px;
+    font-weight: bold;
+    color: #a78bfa;
+}
+
+/* tabla */
+.tabla {
+    border-collapse: collapse;
+    background-color: #0c0e15;
+}
+
+.tabla th {
+    background-color: #121521;
+    color: #a2aabd;
+    text-align: left;
+    padding: 10px;
+}
+
+.tabla td {
+    padding: 10px;
+    border-top: 1px solid #252a38;
+}
+
+/* menu */
+.opciones {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.opciones a {
+    display: block;
+    width: 220px;
+    padding: 18px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #7c3aed, #0891b2);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+}
+
+.opciones a:hover {
+    opacity: 0.85;
+}
